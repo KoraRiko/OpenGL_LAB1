@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/build",
+  "command": "C:/msys64/mingw64/bin/g++.exe  @CMakeFiles/hello_opengl.dir/includes_CXX.rsp -g -o CMakeFiles/hello_opengl.dir/src/main.cpp.obj -c \"C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/main.cpp\"",
+  "file": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/main.cpp",
+  "output": "CMakeFiles/hello_opengl.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/build",
+  "command": "C:/msys64/mingw64/bin/g++.exe  @CMakeFiles/hello_opengl.dir/includes_CXX.rsp -g -o CMakeFiles/hello_opengl.dir/src/house.cpp.obj -c \"C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/house.cpp\"",
+  "file": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/house.cpp",
+  "output": "CMakeFiles/hello_opengl.dir/src/house.cpp.obj"
+},
+{
+  "directory": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/build",
+  "command": "C:/msys64/mingw64/bin/g++.exe  @CMakeFiles/hello_opengl.dir/includes_CXX.rsp -g -o CMakeFiles/hello_opengl.dir/src/steve.cpp.obj -c \"C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/steve.cpp\"",
+  "file": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/steve.cpp",
+  "output": "CMakeFiles/hello_opengl.dir/src/steve.cpp.obj"
+},
+{
+  "directory": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/build",
+  "command": "C:/msys64/mingw64/bin/gcc.exe  @CMakeFiles/hello_opengl.dir/includes_C.rsp -g -o CMakeFiles/hello_opengl.dir/src/glad.c.obj -c \"C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/glad.c\"",
+  "file": "C:/Users/a4jus/VS Programs/OpenGL_LAB1/src/glad.c",
+  "output": "CMakeFiles/hello_opengl.dir/src/glad.c.obj"
+}
+]
